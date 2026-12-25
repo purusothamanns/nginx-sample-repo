@@ -15,12 +15,3 @@ spec:
       containers:
         - name: back-end
           image: 440953937617.dkr.ecr.us-east-2.amazonaws.com/lineaje:20250401203128-patched
-          ports:
-            - containerPort: 80
-          env:
-          - name: DOCKER_ENV
-            value: "dev"
----
-#Service
-apiVersion: v1
-kind:
